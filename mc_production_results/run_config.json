@@ -1,0 +1,34 @@
+{
+  "quick_test": false,
+  "main_Ls": [
+    16,
+    24,
+    32
+  ],
+  "main_seeds": 6,
+  "bkt_Ls": [
+    16,
+    24,
+    32
+  ],
+  "bkt_Ts": [
+    0.94,
+    0.97,
+    1.0,
+    1.03,
+    1.06
+  ],
+  "bkt_seeds": 4,
+  "robust_Ls": [
+    16,
+    24,
+    32
+  ],
+  "robust_seeds": 4,
+  "ntherm_main": 15000,
+  "nprod_main": 80000,
+  "ntherm_scan": 10000,
+  "nprod_scan": 50000,
+  "measure_every": 10,
+  "block_size": 25
+}
